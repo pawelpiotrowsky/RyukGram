@@ -1,130 +1,145 @@
-# [release] RyukGram v1.5.0
-
-### ✨ Highlights
-
-- **Save all**: download every post, reel, story, highlight and profile picture from any profile, paced and resumable
-- **Watchlist media**: new stories, posts and profile pictures from watched accounts saved in HD, with deletion alerts
-- **Custom tabs**: add RyukGram screens, Saved and Activity as real tab bar tabs, with Instagram's own badges
-- **Reels limits by weekday**: pick the days limits apply and set reels-free days
-- **Shortcuts automation**: block reels, pause limits or toggle Messages-only from iOS Shortcuts, even without opening Instagram
-- **Smarter search**: typo-tolerant search with highlighted matches in Settings, MobileConfig and every list
-- **Safer API use**: far fewer requests, better pacing, hourly and daily limits, and full backoff on rate limits
+# [release] RyukGram v2.2.0
 
 ### 🆕 New features
 
-#### Gallery & media
+#### Interface & theme
 
-- Save all from any profile menu by post count or date range, with a resumable queue, daily limit and optional HD videos
-- Save all and Watchlist media can get their own Gallery folder, mix in, or stay hidden
-- Upgrade saved posts, photos and videos to HD from the item menu
-- New video player with pinch zoom, PiP, frame accurate scrubbing and double tap seeking
-- Spot saved posts and stories deleted on Instagram, with a Deleted filter, off by default
-- Save a whole folder to Photos, and delete Save all or Watchlist files by folder
-- Pick several items from the gallery picker and send or post them together
-- Hold any sticker to expand, save, share or copy its link, animated ones stay animated
-- Cutout stickers can come from the Gallery, stay uncut, and be edited first
-- Audio categories: hold a song in any music picker to file it, then pick it from a row or a manager
+- Watch history, likes, comments, exported chats and more can be tabs, home shortcuts or tab holds
+- Likes and history in Saved: switch between saved, liked and watched posts on one page
+- Thai translation
 
-#### Profiles & tracking
+#### Notifications
 
-- Watchlist saves new stories, posts, reels and profile pictures in HD, with per account choices
-- Watchlist carousels save as one album, and each account's stories gather into one updating item
-- Watchlist tracks bio links, pronouns, category, account type and public email and phone
-- Approve or decline follow requests with a swipe or in bulk, with repeat requesters marked
-- Following someone who declined you before asks first, showing how many times and when
-- Follow requests get a home shortcut badge for new requests and answers
-- Clone a profile: search or paste a link, pick what to copy, and optionally keep it synced
-- Bio spoofing, story view count spoofing, and multipliers like 5x that follow the real count
-- Spoofed posts and stories get a View button, and Boost all takes a custom amount
+- Spam prevention, before called Spam protection, also groups voice and view-once messages sent one after another
+- Font downloads, Gallery imports and edits, and reposts can be cancelled too
+- Tasks show how many items are done, like 12 of 40
 
-#### Reels & stories
+#### Settings & shortcuts
 
-- Reels limits by weekday, with reels-free days and a simpler Off, Time or Reels picker
-- Extra reels time can be capped per day, with a custom amount and a wait before it unlocks
-- Story playback panel adds PiP for video stories and next or previous person buttons
-- Playback settings with a live preview, skip step picker and per control toggles
-- Reel buttons can hide or move Instagram's new Shop similar button
-- Instants eye button gets a Toggle mode, or hold it in Button mode to toggle read receipts
-- Overlay layout editor can resize buttons and hide their circle backgrounds
+- Installation check names the real problem with your install and how to fix it, and shows once after installing if there is one
+- Installation check says when another build fits your certificate better
+- Settings your install can't run are greyed out with the reason
 
-#### Interface & shortcuts
+#### Feed & filters
 
-- Tab bar editor adds real tabs with Instagram's red count badge, applied live and kept in Messages-only
-- Launch tab, swiping and hold shortcuts share one Tab bar page, and launch can reopen the last tab
-- Shortcuts page lists every link for iOS automations, with example shortcuts and a Siri prompt
-- Messages-only page reworked with schedule days, timed sessions and undo
-- Hide Meta AI per surface, including the About this post summary
-- Hide some Instagram Plus upsells, and in-app banners for messages, activity or other accounts
-- Hide the full screen button over feed videos
-- Hide hidden chats from the share sheet
-- Grid feed shading, spacing and rounded corners, and an option to turn off its cache
-- Compact save sheet when you have no collections
-- Safari extension opens any Instagram page in the app, and its banner swipes away
-- Update prompt can be snoozed, skipped for a version or turned off
-- Custom emoji fonts can be imported from Android emoji fonts
-- Set the score you send in the DM emoji game
-- Stacked notification pills share one width
-- Slovak translation, thanks to @dddaaadddooo
+- Sort comments by follower count
+- No suggested users can be set per place, like messages only and not profiles
+- No Instagram prompts also blocks full screens like "Update your iPhone"
 
-#### MobileConfig & advanced
+#### Reels & player
 
-- MobileConfig marks configs and params new in the current Instagram version, with New filters
-- Instagram API page shows live usage and cache hits, with an hourly background limit and a daily analyzer cap
+- Disable hold to speed up, so holding the edge of a reel no longer plays it at 2x
+
+#### Stories & Instants
+
+- Story peek Places: pick the screens where holding a story ring peeks it
+- Add any story to yours, even when the owner turned resharing off
+- Max upload quality: photos in your stories and posts upload with much less compression
+- Full quality Instants can go to your custom lists, not only friends and close friends
+
+#### Messages
+
+- Scroll the chat preview when you hold a chat, older messages included, with nothing marked as seen
+- Unsent message indicator: icon tags with an optional circle, strikethrough and a live preview in settings
+- Chat exports have no message limit, jump straight to your dates and continue after a restart
+- Hold to send takes group chats in Always show and Never show
+- Pin people you haven't messaged in the share sheet, and pin from search results
+
+#### Profiles & people
+
+- Clean up activity: browse your watch history, likes, comments, reposts and more, then remove what you pick or everything
+- Posts opened from the Gallery, post search, deleted messages or a pasted link open where you are, and back returns there
+- Spoofed profile counts can be words, like "a few", and also show on your followers list tabs
+- Hide professional dashboard on your own profile
+
+#### Gallery & editors
+
+- File names: pick what goes in, or write your own format with placeholders
+- Saving from several people at once makes one Gallery album per person, and every file keeps its own name
+- Make GIF picks its size from the Done button
+
+#### Advanced & feature flags
+
+- Feature lab presets: Centered chat header and Notes effects, and Classic navigation brings back the older profile header
+- Presets and Meta glasses mode work without turning on Feature lab first
+- Every MobileConfig config and field in Instagram 460 is named, with the new ones marked
 
 ### 🛠 Fixes
 
 #### Instagram compatibility
 
-- Works on Instagram 450, 451 and 452
-- Reels download, expand and repost, DM inbox buttons, Messages-only, lock, story seen and notes work again on 452
-- Send to group hide and confirm, story screenshot blocking and note actions work again on 451
-- Force audio and the story menu hold work again on 450
-- Like confirm, Hide Meta AI, story midcards and notes tray cover Instagram's newest variants
-- Custom GIF in comments works with the new GIF button, and sticker slider counts update
-- Note audio downloads and Plus story peek work again
-- Hiding both call buttons also hides the group chat call button
-- Full follower and post counts work again on the newer profile header
-- Sideloaded iOS 15 and 16 builds run newer Instagram, and the share sheet no longer crashes on iOS 15.0 to 15.3
+- Works on Instagram 460
+- Swipe left to profile, Show reel date, Reels limit and the Following feed work again
+- Custom sticker colors, and hiding search suggestions, the notes tray and suggested post labels work again
+- Native tab bar works on iOS 26 instead of crash looping
+- Device masking covers every connection and web page, with iOS versions Instagram accepts for login
+- iOS 15: no more crash loop while a post or story is uploading
+- iOS 15: no more crash shortly after opening Instagram from the second day on
+- iOS 15: fixed more places where Instagram calls features that only exist on iOS 16
+- Removed the Hold for 2x on feed videos preset
 
-#### API & performance
+#### Messages
 
-- Far fewer and better paced API requests, which should cut Instagram warnings and rate limits
-- Checkpoint and challenge replies count as rate limits, and the cooldown survives a relaunch
-- Follow status in follower lists is correct and no longer slows scrolling
-- Reels no longer stutter while downloads or background checks run
-- Reel scrubber seeks respond faster and no longer stall playback
-- Profile Analyzer and follow request batches keep running in the background
+- Unsend selected messages always offers Unsend, also after Instagram stops showing its delete dialog
+- Messages you delete only for yourself are no longer marked or announced as unsent
+- Silence incoming calls no longer makes iOS close Instagram when a call comes in
+- Locked chats never show a preview when you hold them in the inbox
+- Back from a chat opened through its preview returns to the inbox instead of Home
+- Hide Blend and Hide Label also clear them from the ... menu in the chat header, and the ... goes away when it's empty
+- Chat header buttons no longer touch long names in the centered chat header
+- Gallery files edited in the chat picker send again
+- Hold to send shows people in your Always show order
+- Pinned people in the share sheet keep the grid straight
+- Chat exports include the text of story replies
+- PDF exports handle very long chats
+- Unsent messages keep their color while you hold them
+- Chat theme bubbles fill their corners when messages are grouped
+- GIFs from a link keep their shape instead of being cropped to a square
+- Downloading a voice message from its hold menu no longer leaves the reaction bar on screen
 
-#### Media & playback
+#### Stories & Instants
 
-- Instants videos save as videos again
-- Call recordings no longer sound sped up
-- Voice messages sent as replies can be downloaded
-- OGG voice messages play in the deleted messages log and Gallery
-- HD previews start right away instead of downloading first
-- Standard quality is greyed out when unavailable, and downloads no longer save broken files
-- Spoofed post previews no longer go blank, and expired thumbnails reload properly
-- PiP plays more videos, gives up on stuck playback and can retry
-- Long links to a private account's post open the original post
-- Muting from the reels playback panel sticks
-- Disabling auto-unmute works again with the volume buttons
+- Fixed a crash when tapping the story text tool with custom fonts on
+- If your fonts still crash the text tool, they turn off there on the next launch and Instagram opens normally
+- Fixed crashes opening Instants, and videos from Watched stories
+- Story peek opens right away on every avatar with a story ring, and tapping it opens the story
+- Story peek no longer opens for people without a story, and Mute in its menu works
+- A story waits while a confirmation is open, so your vote or like lands on the right one
+- Custom story background colors show on reshared posts
+- Spoofed story views also show in the viewers list header
+- The story viewers list follows your theme, and its refresh button has its icon back
+- The story reply box no longer picks up a chat theme's colors
+- Instants buttons show again in Instagram's newer Instants header
+- Full quality Instants upload through Instagram's own connection
+- Marking an Instant as seen reaches the sender right away and works on every account, even if you close the viewer
+- Saved Instants keep the right username, date and file name, and saving all covers everyone's Instants
+
+#### Profiles & filters
+
+- Switching accounts with their own settings profiles is instant again
+- Follow requests declined right after sending show as declined, and a stuck check recovers on its own
+- Real followers no longer show as "Doesn't follow you" for a moment, or as unfollowed in Profile Tracker
+- Bulk actions stop when you switch accounts, and actions still waiting never run on the other one
+- Visit count and Follows you no longer overlap on a profile
 
 #### Interface & stability
 
-- Message peek no longer marks chats as seen
-- Grid feed respects the suggested posts and reels filters, and keeps loading after You're all caught up
-- Hide suggested users also removes the suggested accounts carousel in reels
-- Hide story highlights also skips them after stories end
-- Story overlay buttons sit on the story on every screen size
-- Reel sidebar buttons keep even spacing and no longer overlap when reordered
-- Reels hold controls no longer crash Instagram
-- Custom emoji fonts apply everywhere
-- Profile picture in the story tray hold menu opens again
-- Tab, shortcut, action bar and lock names follow the app language
-- Settings icons share one size and color
-- Settings search no longer shows a grey box on iOS 26
-- Restoring a backup brings back the stories archive, and export ticks everything by default
+- Fixed a login crash on sideloaded installs whose shared folder can't be written to
+- Turning off video autoplay no longer crashes the feed
+- Fixed another crash reading video details on some posts
+- Fixed rare crashes in search, music search, the reel menu and profile grids
+- Importing a large set of Feature lab changes no longer freezes the app
+- Holding a reel opens the playback panel again when Hold controls is set to it
+- Declining Confirm refresh no longer leaves the spinner turning
+- Only downloads use the progress bubble, other tasks show their progress in a toast
+- Importing many files to the Gallery no longer blocks the app
+- Gallery sort and filter sheets slide in cleanly
+- With several custom tabs, the open one is highlighted instead of the first
+- Home shortcut button no longer covers the Following and For you tabs
+- Grid feed no longer leaves an empty strip above stories after a cold start
+- Two copies of RyukGram on a jailbreak no longer run together, and Installation check tells you
 
 ### ⚠️ Known issues
 
+- Region-muted songs may stay silent where Instagram serves the video without audio
 - Unfollow confirmation is missing on profiles in Instagram 446 and later
